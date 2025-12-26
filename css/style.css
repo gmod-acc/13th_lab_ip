@@ -1,0 +1,157 @@
+@import url('fonts.css');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* Clearfix для очистки float */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.header {
+    max-width: 1350px;
+    margin: 60px auto;
+    /* Убираем flex */
+}
+
+.logo {
+    font-family: "Crete Round", serif;
+    font-weight: 400;
+    font-size: 34px;
+    float: left; /* Логотип слева */
+}
+
+.nav_menu {
+    /* Убираем flex-свойства */
+    float: right; /* Навигация справа */
+    padding-top: 13px;
+}
+
+.menu_item {
+    list-style: none;
+    float: left; /* Элементы меню в строку */
+    margin-left: 5px;
+}
+
+.menu_link {
+    text-decoration: none;
+    padding: 0 20px;
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #060c31;
+    font-style: normal;
+    display: block;
+}
+
+.main_title {
+    font-family: "Crete Round", serif;
+    font-weight: 400;
+    font-size: 58px;
+    line-height: 64px;
+    margin-bottom: 36px;
+    max-width: 500px;
+}
+
+.text {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    line-height: 28px;
+    margin-bottom: 48px;
+    max-width: 375px;
+}
+
+.wrapper_section {
+    max-width: 1250px;
+    padding: 50px 20px 135px 150px;
+    margin: 0 auto;
+    /* Убираем flex */
+}
+
+.text_section {
+    width: 45%; /* Задаем ширину */
+    margin-right: 5%; /* Отступ вместо flex gap */
+    float: left; /* Блок текста слева */
+}
+
+.picture_section {
+    width: 45%; /* Задаем ширину */
+    float: right; /* Изображение справа */
+}
+
+.blue_button {
+    display: inline-block;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    height: 50px;
+    width: 152px;
+    cursor: pointer;
+    border-radius: 25px;
+    margin-right: 20px;
+    color: #fff;
+    background-color: #233fe2;
+    border: none;
+}
+
+.blue_button:hover {
+    background-color: #405aee;
+}
+
+.red_button {
+    display: inline-block;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    height: 50px;
+    width: 152px;
+    cursor: pointer;
+    border-radius: 25px;
+    margin-right: 20px;
+    border: solid 2px #ffb0b1;
+    color: #000;
+    background-color: #fff;
+}
+
+.red_button_nav:hover,
+.red_button:hover {
+    background-color: #ffcccd;
+}
+
+.red_button_nav {
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 13px;
+    height: 46px;
+    width: 150px;
+    cursor: pointer;
+    border-radius: 26px;
+    color: #060c31;
+    background-color: white;
+    border: solid 2px #ffb0b1;
+    float: right; /* Кнопка справа */
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.footer {
+    max-width: 1550px;
+    margin: 0 auto;
+    padding-right: 200px;
+    /* Убираем flex */
+    float: right; /* Весь футер справа */
+}
+
+.partners_logo {
+    margin-left: 105px;
+    float: left; /* Логотипы партнеров в строку */
+}
